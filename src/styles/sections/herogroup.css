@@ -1,0 +1,26 @@
+.hero-group .heading {
+    padding-bottom: 50px;
+}
+
+.hero-group figure {
+    text-align: center;
+    border-right: 2px solid #dddddd;
+    height: 100%;
+}
+
+.hero-group .swiper-slide {
+    height: auto;
+}
+
+.heroSlider {
+    padding-bottom: 70px;
+}
+
+.swiper-pagination-bullet-active {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+}
+
+.hero-group .swiper-slide {
+    height: auto;
+}

@@ -1,0 +1,46 @@
+.spirit .heading h2 {
+    background: #6080C4;
+    background: linear-gradient(to right, #6080C4 5%, #0EA890 60%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 140px;
+    line-height: 0.9;
+    position: relative;
+    z-index: 9;
+}
+
+.spirit .spSlider {
+    margin-top: -200px;
+}
+
+.spirit figure img {
+    width: 100%;
+    height: auto;
+}
+
+.catArrow1 svg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 2px;
+    background: linear-gradient(#fffffff0, #ffffff) padding-box, linear-gradient(120deg, rgba(26, 162, 152, 1), rgba(96, 128, 196, 1)) border-box;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.catArrow1 {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding-left: 200px;
+    margin-top: -70px;
+    position: relative;
+    z-index: 1;
+}
+
+.catArrow1 svg:hover {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    cursor: pointer;
+    color: #ffffff;
+}

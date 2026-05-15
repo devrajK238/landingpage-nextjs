@@ -1,0 +1,7 @@
+:root {
+    --backgroundGradient: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    --text: #555;
+    --white: #fff;
+    --container: 1200px;
+    --section-space: 120px;
+}

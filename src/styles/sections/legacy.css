@@ -1,0 +1,52 @@
+.legacy {
+    background: #000;
+    color: #fff;
+    position: relative;
+}
+
+.catArrow svg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 2px;
+    background: linear-gradient(#000000f0, #000000) padding-box, linear-gradient(120deg, rgba(26, 162, 152, 1), rgba(96, 128, 196, 1)) border-box;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.catArrow {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    top: 50%;
+}
+
+.catArrow svg:hover s {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    cursor: pointer;
+}
+
+.legacy .legCon {
+    text-align: center;
+}
+
+.legacy .legCon h3 {
+    font-size: 50px;
+    width: fit-content;
+    margin: 20px auto 35px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid;
+    border-image: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    border-image-slice: 1;
+}
+
+.catArrow svg:hover {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    cursor: pointer;
+}
+
+.legacy .legCon figure img {
+    margin: auto;
+}

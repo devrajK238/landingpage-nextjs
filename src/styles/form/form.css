@@ -1,0 +1,326 @@
+/* form css */
+
+.form-sec {
+    position: fixed;
+    top: 27%;
+    right: 0px;
+    width: 360px;
+    background: var(--red);
+    padding: 30px;
+    z-index: 9;
+    transition: .3s all;
+    z-index: 9999;
+    border-radius: 0;
+}
+
+.form-sec .close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #ffffff;
+    font-size: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.slide-righta.form-sec {
+    transform: translatex(120%);
+    transition: .3s all;
+}
+
+.hides.form-sec {
+    transform: translatex(120%);
+    transition: .3s all;
+}
+
+.adm-txt h3 {
+    font-size: 27px;
+    color: #ffffff;
+}
+
+.adm-txt h4 {
+    font-size: 23px;
+    color: #fff;
+}
+
+.adm-txt {
+    color: #000;
+    text-align: center;
+    margin-bottom: 12px;
+    line-height: 30px;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+.form-sec .form-group {
+    position: relative;
+    padding-left: 20px;
+    background: #ffffff;
+    border-radius: 0;
+    margin-bottom: 21px;
+}
+
+.form-sec .form-group::before {
+    position: absolute;
+    content: "";
+    width: 30px;
+    height: 40px;
+    background-position: -3px -11px;
+    top: 7px;
+    left: 4px;
+}
+
+.form-sec .form-group.email::before {
+    background-position: -3px -57px;
+    width: 30px;
+}
+
+.form-sec .form-group.Mobile::before {
+    background-position: -4px -103px;
+}
+
+.form-sec .form-group.State::before {
+    background-position: 1px -161px;
+    top: 5px;
+    height: 25px;
+    width: 33px;
+    background-size: 30px;
+}
+
+.form-sec .form-group.City::before {
+    background-position: -3px -242px;
+    top: 5px;
+    height: 21px;
+}
+
+
+/* .checkbox-label input:checked~.checkmark {
+    background-color: #fff;
+} */
+
+.checkmark {
+    position: absolute;
+    top: 3px;
+    left: 0;
+    height: 14px;
+    width: 14px;
+    border: solid 1px #fff;
+    /* background: black;
+    background-color: black; */
+    border-radius: 0;
+}
+
+.checkbox-label input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkbox-label .checkmark::after {
+    left: 4px;
+    top: 1px;
+    width: 4px;
+    height: 8px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.checkbox-label input:checked~.checkmark:after {
+    display: block;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox-label {
+    display: block;
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: -1px;
+    cursor: pointer;
+    font-size: 14px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    color: #ffffff;
+    line-height: 19px;
+}
+
+.sbt {
+    border: solid 1px var(--form-submit-button);
+    border-radius: 0;
+    padding: 8px 20px;
+    color: #000;
+    font-weight: bold;
+    /* text-transform: uppercase; */
+    margin: 14px auto 0;
+    width: 100%;
+    display: inherit;
+    font-size: 20px;
+    background-color: #fff;
+}
+
+.input {
+    border: none;
+    padding: 0;
+    height: 30px;
+    width: 100%;
+    border-radius: 0;
+    font-size: 13px;
+    color: #000000;
+    background: rgb(255 255 255);
+    outline: 0;
+    font-weight: 600;
+}
+
+::placeholder {
+    color: #000000;
+}
+
+.form-sec.show.slide {
+    right: 40px;
+}
+
+.form-sec.show {
+    position: fixed;
+    right: -940px;
+    left: auto;
+    transition: all 0.5s;
+    z-index: 99;
+    top: 48%;
+    margin-top: -203px;
+}
+
+.topenq1.mobile {
+    display: none;
+}
+
+.topenq {
+    right: 0px;
+    transform: rotate(90deg) translatey(-39px);
+}
+
+.topenq {
+    position: fixed;
+    top: 49%;
+    right: -55px;
+    transform: rotate(90deg);
+    overflow: hidden;
+    z-index: 300;
+    background-color: var(--enquiry-button-background-color);
+    color: #fff;
+    outline: none;
+    z-index: 999;
+}
+
+.topenq .btn:hover {
+    outline: none;
+    color: #fff;
+    border: none;
+    background: var(--blue);
+}
+
+.topenq .btn {
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 13px 21px;
+    z-index: 999999999;
+    position: relative;
+    display: inline-block;
+    background-color: var(--blue);
+    text-decoration: none;
+}
+
+.error {
+    color: #fdf8f8;
+    font-size: 12px;
+    margin-left: 4px;
+    position: absolute;
+    bottom: -15px;
+    left: 0px;
+    line-height: 11px;
+}
+
+@media (max-width: 576px) {
+    .form-sec {
+        width: 95%;
+        padding: 20px;
+        position: static;
+        transform: none;
+        transform: initial;
+        margin: auto;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+    .form-sec .close {
+        display: none;
+    }
+    .slide-righta .form-sec {
+        right: 0;
+        display: none;
+    }
+    .topenq {
+        position: fixed;
+        top: auto;
+        top: initial;
+        width: 100%;
+        right: auto;
+        right: initial;
+        transform: none;
+        transform: initial;
+        overflow: hidden;
+        z-index: 300;
+        bottom: 0;
+    }
+    .topenq1.mobile {
+        display: block;
+    }
+    .topenq.desktop {
+        display: none;
+    }
+    .topenq1 {
+        position: fixed;
+        top: auto;
+        top: initial;
+        width: 100%;
+        right: auto;
+        right: initial;
+        transform: none;
+        transform: initial;
+        overflow: hidden;
+        z-index: 300;
+        bottom: 0;
+        z-index: 9999;
+        background: #e31937;
+    }
+    .special_item:focus-visible {
+        outline: none;
+    }
+    .topenq1.mobile a {
+        display: block;
+        text-align: center;
+        background-color: var(--red);
+        padding: 15px;
+        transition: all 0.3s ease;
+        color: white;
+        font-size: 16px;
+        text-decoration: none;
+    }
+    .slide-righta.active .side-slide-form-wrap {
+        display: block;
+    }
+    .admission {
+        margin-top: 0rem;
+    }
+}

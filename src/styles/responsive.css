@@ -1,0 +1,862 @@
+@media(max-width:1600px) {
+    .social .soci .item h5 {
+        font-size: 25px;
+    }
+    .cataSlider .swiper-slide {
+        width: 500px;
+    }
+    .social .soci .item h4 {
+        font-size: 22px;
+    }
+    .internship figure {
+        margin-top: -240px;
+    }
+    .container {
+        padding: 0 200px;
+    }
+    .social {
+        width: 330px;
+    }
+    .academics figure img {
+        width: 410px;
+    }
+    .logo {
+        width: 250px;
+    }
+    .banCon h1 {
+        font-size: 55px;
+    }
+    .banCon h2 {
+        font-size: 37px;
+    }
+    .banCon h3 {
+        font-size: 80px;
+        margin-top: -7px;
+    }
+    .internship p {
+        padding-left: 200px;
+    }
+    .banCon h4 {
+        font-size: 26px;
+    }
+    .banInfo h6 {
+        font-size: 30px;
+    }
+    h2,
+    .internship .heading h2:nth-child(2) span {
+        font-size: 45px;
+    }
+    .mentor p,
+    .menti p {
+        font-size: 25px;
+    }
+    .banInfo .heading {
+        text-align: center;
+        padding: 50px 0px 30px;
+        margin-top: 70px;
+    }
+    .catCon figure img {
+        width: 180px;
+    }
+    .built .heading .h2 h2:first-child {
+        margin-top: -16px;
+    }
+    .legacy .legCon h3 {
+        font-size: 40px;
+    }
+    .info-box.box4 {
+        top: 120px;
+    }
+    .info-box.box2 {
+        left: 40px;
+    }
+    .academics h3 {
+        font-size: 35px;
+    }
+    .strSlider .str {
+        padding-bottom: 30px;
+    }
+    .strSlider .str .leftS p {
+        font-size: 20px;
+    }
+    .catiCon figure {
+        height: 350px;
+    }
+    .strSlider {
+        padding-bottom: 20px;
+    }
+    p,
+    li {
+        font-size: 24px;
+    }
+    .story .heading {
+        padding-bottom: 30px;
+    }
+    .story .row {
+        margin-top: -40px;
+    }
+    .spirit .heading h2 {
+        font-size: 120px;
+    }
+}
+
+@media(max-width:1400px) {
+    .lrnCon .item.itm:nth-child(1) h3 {
+        padding-left: 32px;
+    }
+    .container {
+        padding: 0 150px;
+    }
+    .form-sec {
+        top: 14%;
+    }
+    .mentor,
+    .menti {
+        background: #fff;
+        padding: 30px;
+    }
+    .social .soci .item h5 {
+        font-size: 22px;
+        padding-left: 5px;
+    }
+    .social .soci .item h4 {
+        font-size: 20px;
+    }
+    .social {
+        right: 10px;
+        width: 320px;
+    }
+    .social .soci::after {
+        width: 30%;
+    }
+    .legacy .legCon h3 {
+        font-size: 35px;
+    }
+    .social .soci .item {
+        min-height: 90px;
+    }
+    .info-box.box5 {
+        left: -40px;
+    }
+    .social .soci {
+        padding: 20px 20px 0 15px;
+    }
+    .hero-box {
+        height: 570px;
+    }
+    .sun-img {
+        height: 410px;
+    }
+    .info-box {
+        font-size: 20px;
+    }
+    .info-box.box4 {
+        top: 80px;
+    }
+    .info-box.box5 {
+        top: 120px;
+    }
+    .info-box.box3 {
+        top: 60px;
+        left: -90px;
+    }
+    .lrnCon .item h3 {
+        font-size: 23px;
+    }
+    p,
+    li {
+        font-size: 20px;
+    }
+    .story .row {
+        margin-top: 0px;
+    }
+    .spirit .spSlider {
+        margin-top: -160px;
+    }
+}
+
+@media(max-width:1300px) {
+    .social {
+        bottom: 20px;
+    }
+    .academics h3 {
+        font-size: 30px;
+    }
+    .academics figure img {
+        width: 350px;
+    }
+    .cataSlider .swiper-slide {
+        width: 400px;
+    }
+    .social .soci {
+        padding: 12px;
+    }
+    .spirit .heading h2 {
+        font-size: 100px;
+    }
+    .strSlider .str .leftS p {
+        font-size: 16px;
+    }
+    .story .row {
+        margin-top: -40px;
+    }
+    p,
+    li {
+        font-size: 16px;
+    }
+    .learn {
+        padding: 0;
+    }
+    section.drawn h4 {
+        font-size: 25px;
+    }
+    .catArrow svg,
+    .dnwArrow svg,
+    .buArrow svg,
+    .catafArrow svg,
+    .catArrow1 svg {
+        width: 32px;
+        height: 32px;
+    }
+    h2 {
+        font-size: 40px;
+    }
+    .lrnCon figure img {
+        width: 180px;
+    }
+    .outcomes .outCon h3 {
+        font-size: 120px;
+    }
+    .outcomes .outCon h3 span {
+        font-size: 45px;
+    }
+    .outcomes .outCon h4 {
+        font-size: 21px;
+    }
+    .hero-sec {
+        padding-top: 0;
+    }
+    .built .heading .h2 h2:first-child {
+        font-size: 114px;
+    }
+    .built .heading .h2 {
+        padding-bottom: 10px;
+    }
+    .catCon figure img {
+        width: 140px;
+    }
+}
+
+@media(max-width:1200px) {
+    .catArrow1 {
+        margin-top: -60px;
+    }
+    .academics h3 {
+        font-size: 28px;
+        padding: 30px;
+    }
+    .lrnCon .item h3 {
+        font-size: 18px;
+    }
+    .container {
+        padding: 0 100px;
+    }
+    .lrnCon figure img {
+        width: 140px;
+    }
+    .legacy .legCon h3 {
+        font-size: 25px;
+    }
+    .internship figure {
+        margin-top: -180px;
+    }
+    .social .soci .item h4 {
+        font-size: 16px;
+    }
+    .social .soci .item h5 {
+        font-size: 18px;
+    }
+    .social {
+        width: 260px;
+    }
+    .internship {
+        padding-top: 70px;
+    }
+    footer p {
+        font-size: 16px;
+        border: 3px solid;
+        padding: 10px 20px 10px;
+    }
+    .spirit .heading h2 {
+        font-size: 85px;
+    }
+    .spirit .spSlider {
+        margin-top: -125px;
+    }
+    .hero-group figure {
+        padding: 0 40px;
+    }
+    .story .row {
+        margin-top: 0px;
+    }
+    .strSlider .str .leftS {
+        padding: 30px;
+    }
+    .dnwSlider {
+        margin-left: 30px;
+    }
+    section.drawn h4 {
+        font-size: 22px;
+    }
+    .internship .heading h2:nth-child(2) {
+        font-size: 115px;
+        right: 70px;
+        top: 15px;
+    }
+    .banInfo h6 {
+        font-size: 22px;
+    }
+    .banInfo .heading {
+        padding: 30px 0px 30px;
+        margin-top: 50px;
+    }
+    .mentor p,
+    .menti p {
+        font-size: 18px;
+    }
+    h2,
+    .internship .heading h2:nth-child(2) span {
+        font-size: 33px;
+    }
+    .business .heading {
+        padding: 10px 0;
+    }
+    .buslCon h3 {
+        font-size: 25px;
+    }
+    .buslCon p {
+        font-size: 16px;
+    }
+    .cataSlider .swiper-slide {
+        width: 400px;
+    }
+}
+
+@media(max-width:992px) {
+    .container {
+        padding: 0 20px;
+    }
+    .hero {
+        height: auto;
+        padding: 80px 0;
+    }
+    .logo {
+        width: 180px;
+        top: 10px;
+        left: 10px;
+    }
+    .banCon h1 {
+        font-size: 40px;
+    }
+    .banCon h2 {
+        font-size: 25px;
+    }
+    .banCon h3 {
+        font-size: 59px;
+    }
+    .banCon h4 {
+        font-size: 19px;
+        padding-top: 10px;
+    }
+    .hero {
+        padding: 20px 0 60px;
+    }
+    .internship figure {
+        margin-top: -30px;
+    }
+    .internship p {
+        padding-left: 0;
+        padding-top: 20px;
+    }
+    .catCon figure:first-child {
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+    .catCon figure img {
+        width: 120px;
+    }
+    .built {
+        padding-top: 0;
+    }
+    .legacy .heading {
+        padding-bottom: 50px;
+    }
+    .catArrow {
+        position: unset;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    .outcomes .row {
+        gap: 20px 0;
+    }
+    .info-box {
+        font-size: 14px;
+        margin: 0;
+    }
+    .info-box.box2 {
+        left: 110px;
+    }
+    .info-box.box5 {
+        left: 90px;
+        top: 150px;
+    }
+    .learn .heading {
+        padding-bottom: 40px;
+    }
+    .academics .heading {
+        padding-bottom: 40px;
+    }
+    .academics figure {
+        margin-top: 30px;
+    }
+    .catiCon h3 {
+        font-size: 25px;
+    }
+    .business .heading {
+        padding-bottom: 30px;
+    }
+    h2 br {
+        display: none;
+    }
+    .buslCon {
+        padding-bottom: 40px;
+    }
+    .businSlider {
+        padding: 0;
+    }
+    .drn {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .drn .item {
+        width: 48%;
+    }
+    .dnwSlider {
+        margin-left: 0;
+    }
+    .spirit .spSlider {
+        margin-top: 20px;
+    }
+    .spirit .heading h2 {
+        font-size: 55px;
+    }
+    .spirit {
+        padding-bottom: 0;
+    }
+}
+
+@media(max-width:768px) {
+    .strSlider .str {
+        padding-bottom: 30px;
+        flex-direction: column;
+    }
+    .strSlider .str .leftS,
+    .leftR,
+    .leftR figure img {
+        width: 100%;
+    }
+    .cataSlider .swiper-slide {
+        width: 300px;
+    }
+    .campus .heading h2,
+    .campus .heading p {
+        width: 100%;
+    }
+    .hero-box {
+        padding: 40px;
+    }
+    .info-box.box2,
+    .info-box.box4,
+    .info-box.box3,
+    .info-box.box5 {
+        left: 0;
+        top: 0;
+    }
+    .sun-img {
+        height: auto;
+        left: unset;
+        transform: unset;
+        right: 0;
+        width: 280px;
+    }
+    .legCon figure img {
+        width: 150px;
+    }
+    .built .heading .h2 h2:first-child {
+        font-size: 44px;
+        margin-top: 0;
+    }
+    .internship .heading h2:nth-child(2) {
+        right: 0;
+        top: -23px;
+    }
+    .banInfo .row .col-lg-4:nth-child(2) h6 {
+        margin: 0 10px;
+    }
+    .banInfo h6 {
+        font-size: 18px;
+    }
+    section {
+        padding: 40px 0;
+    }
+    .banCon h1 {
+        font-size: 25px;
+    }
+    .banCon h2 {
+        font-size: 20px;
+    }
+    .banCon h3 {
+        font-size: 39px;
+        margin-top: 0;
+    }
+    .banCon h4 {
+        font-size: 14px;
+    }
+    .logo {
+        width: 130px;
+    }
+    .hero {
+        padding: 0px 0 40px;
+    }
+}
+
+@media(max-width:576px) {
+    .banInfo h6 {
+        font-size: 14px;
+    }
+    .banInfo h6 br {
+        display: none;
+    }
+    .container {
+        padding: 0 15px;
+    }
+    h2,
+    .internship .heading h2:nth-child(2) span {
+        font-size: 25px;
+    }
+    .banInfo .container .row:last-child {
+        gap: 10px 0;
+        --bs-gutter-x: 10px;
+    }
+    .mentor,
+    .menti {
+        padding: 20px;
+    }
+    .menti figure img {
+        width: 45px;
+    }
+    .mentor figure:first-child,
+    .menti figure {
+        padding-bottom: 10px;
+    }
+    .internship .heading {
+        flex-direction: column;
+    }
+    .social {
+        position: relative;
+        left: 0;
+        bottom: -14px;
+        margin-bottom: 30px;
+    }
+    .catCon figure img {
+        width: 90px;
+    }
+    .item.active::after {
+        border-bottom: 5px solid;
+    }
+    .internship p {
+        padding-top: 0;
+    }
+    .mentor p br,
+    .menti p br {
+        display: none;
+    }
+    .mentor figure:last-child {
+        margin-top: 20px;
+    }
+    .internship {
+        padding-top: 40px;
+    }
+    .internship figure img {
+        bottom: -17px;
+    }
+    .built .heading .h2 {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .legacy .legCon h3 {
+        font-size: 14px;
+    }
+    .legCon figure img {
+        width: 110px;
+    }
+    .legacy .heading {
+        padding-bottom: 25px;
+    }
+    .legacy .legCon h3 {
+        font-size: 14px;
+        margin: 15px auto 15px;
+    }
+    .legacy h2 {
+        text-align: center;
+    }
+    .outcomes .outCon h3 {
+        font-size: 60px;
+    }
+    .outcomes .outCon h3 span {
+        font-size: 22px;
+        padding-left: 3px;
+    }
+    .outcomes .outCon h4 {
+        font-size: 14px;
+    }
+    .hero-sec .heading {
+        padding: 0 0px 20px;
+    }
+    .hero-box {
+        height: auto;
+        padding: 20px;
+    }
+    .outcomes p {
+        margin-top: -17px;
+    }
+    .catArrow {
+        margin-top: 20px;
+    }
+    .hero-box .row .col-lg-6 {
+        display: flex;
+        gap: 5px;
+    }
+    .hero-box .row {
+        gap: 5px;
+    }
+    .info-box {
+        font-size: 12px;
+        padding: 5px;
+        width: 50%;
+        text-align: center;
+        place-content: center;
+    }
+    .sun-img {
+        display: none;
+    }
+    .lrnCon .item {
+        flex-direction: column;
+    }
+    .lrnCon .item.itm:nth-child(2) figure {
+        width: 70%;
+        padding-bottom: 10px;
+    }
+    .lrnCon .item.itm:nth-child(1) h3 {
+        padding-left: 0;
+    }
+    .lrnCon .item.itm figure {
+        width: 50%;
+    }
+    .lrnCon .item:first-child {
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+        min-height: 140px;
+    }
+    .lrnCon figure img {
+        width: 90px;
+    }
+    .lrnCon .item h3 {
+        font-size: 14px;
+    }
+    .lrnCon .item:first-child {
+        padding-bottom: 20px;
+        margin-bottom: 10px;
+        min-height: 130px;
+    }
+    .lrnCon .item {
+        text-align: center;
+    }
+    .learn .heading {
+        padding-bottom: 20px;
+        text-align: center;
+    }
+    .academics .heading {
+        padding-bottom: 20px;
+    }
+    .academics h3 {
+        font-size: 22px;
+        padding: 16px;
+    }
+    .academics .col-lg-6 h3:last-child {
+        margin-top: 10px;
+    }
+    .campus .heading {
+        flex-direction: column;
+        gap: 10px;
+        padding-bottom: 20px;
+    }
+    .catArrow svg,
+    .dnwArrow svg,
+    .buArrow svg,
+    .catafArrow svg,
+    .catArrow1 svg {
+        width: 23px;
+        height: 23px;
+    }
+    .cataSlider .swiper-slide {
+        width: 160px;
+    }
+    .catiCon figure {
+        height: 160px;
+    }
+    .catiCon h3 {
+        font-size: 16px;
+        padding: 10px;
+    }
+    .catafArrow {
+        margin-bottom: 10px;
+    }
+    .buslCon h3 {
+        font-size: 18px;
+    }
+    .buslCon p {
+        font-size: 12px;
+        padding: 0 0 10px;
+        margin-bottom: 10px;
+    }
+    .drn {
+        gap: 10px;
+    }
+    section.drawn h4 {
+        font-size: 16px;
+    }
+    p,
+    li {
+        font-size: 14px;
+    }
+    .drn .item {
+        width: 48%;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+    section.drawn h4 {
+        font-size: 16px;
+        padding: 10px 0 5px;
+    }
+    .dnwSlider .swiper-slide .dnwCon:first-child {
+        margin-bottom: 20px;
+    }
+    section.drawn .heading {
+        padding-bottom: 30px;
+    }
+    section.drawn p br {
+        display: none;
+    }
+    .dnwArrow {
+        margin-top: 30px;
+    }
+    .story .heading {
+        padding-bottom: 20px;
+    }
+    .strSlider .str .leftS small {
+        font-size: 20px;
+        margin-top: 15px;
+    }
+    .strSlider .str .leftS {
+        padding: 12px;
+    }
+    .strSlider .str .leftS small span {
+        font-size: 14px;
+        margin-top: -7px;
+    }
+    .leftR {
+        width: 50%;
+        margin: -40px auto 0;
+    }
+    .strSlider .str {
+        padding-bottom: 10px;
+    }
+    .spirit .heading h2 {
+        font-size: 45px;
+    }
+    .hero-group figure {
+        padding: 0 20px;
+    }
+    .hero-group .heading {
+        padding-bottom: 30px;
+    }
+    footer {
+        margin: 0 20px 50px;
+    }
+    .heroSlider {
+        padding-bottom: 50px;
+    }
+    .story {
+        padding-bottom: 0;
+    }
+    .banCon h1 {
+        font-size: 20px;
+    }
+    .banCon h1 {
+        font-size: 20px;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        width: 41%;
+    }
+    .hero {
+        background-position: 28%;
+        padding-bottom: 20px;
+    }
+    .banCon h1 br {
+        display: none;
+    }
+    .banCon {
+        padding-top: 80px;
+    }
+    .logo {
+        width: 100px;
+    }
+    .banInfo .heading {
+        padding: 20px 0px 20px;
+        margin-top: 20px;
+    }
+    .banInfo .row .col-lg-4:nth-child(2) h6 {
+        margin: 0 0px;
+        padding: 0 10px;
+        word-wrap: break-word;
+    }
+    .banInfo .row {
+        --bs-gutter-x: 10px;
+    }
+    .catArrow1 {
+        margin-top: 20px;
+        padding: 0;
+    }
+    .social .soci .item {
+        min-height: 80px;
+    }
+    p {
+        word-break: break-all;
+    }
+    .topenq1.mobile .btn {
+        display: block;
+        text-align: center;
+        background-color: var(--red);
+        padding: 15px;
+        transition: all 0.3s ease;
+        color: white;
+        font-size: 16px;
+        text-decoration: none;
+        margin: auto;
+    }
+    .strSlider .str .leftS p {
+        font-size: 14px;
+    }
+}

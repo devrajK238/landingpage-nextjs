@@ -1,0 +1,39 @@
+.strSlider .str {
+    display: flex;
+    gap: 50px;
+    align-items: end;
+}
+
+.strSlider .str .leftS {
+    width: 70%;
+    background: #1AA298;
+    background: linear-gradient( 270deg, rgba(26, 162, 152, 1) -10%, rgba(96, 128, 196, 1) 83%);
+    color: #fff;
+    padding: 50px;
+}
+
+.strSlider .str .leftS small {
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 20px;
+    display: block;
+}
+
+.strSlider .str .leftS small span {
+    display: block;
+    font-size: 22px;
+    margin-top: -10px;
+}
+
+.story .heading {
+    padding-bottom: 50px;
+}
+
+.strSlider {
+    padding-bottom: 50px;
+}
+
+.swiper-pagination-bullet-active {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+}

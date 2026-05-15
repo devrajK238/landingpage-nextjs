@@ -1,0 +1,95 @@
+.banInfo {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    color: #fff;
+}
+
+.banInfo h6 {
+    text-align: center;
+    font-size: 35px;
+}
+
+.banInfo .row .col-lg-4:nth-child(2) h6 {
+    border: 2px solid #fff;
+    border-top: 0;
+    border-bottom: 0;
+    height: 100%;
+    margin: 0 30px;
+}
+
+
+/* mentors section css start */
+
+.mentor,
+.menti {
+    background: #fff;
+    padding: 50px;
+    height: 100%;
+    color: #000;
+}
+
+.banInfo .heading {
+    text-align: center;
+    padding: 50px;
+    border-top: 1px solid #fff;
+    margin-top: 70px;
+}
+
+.mentor p,
+.menti p {
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.mentor figure:first-child,
+.menti figure {
+    padding-bottom: 15px;
+}
+
+.banInfo .container .row:last-child {
+    gap: 20px 0;
+}
+
+.mentor {
+    padding-bottom: 0 !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.mentor figure:last-child {
+    margin-top: auto;
+}
+
+.catCon figure img {
+    aspect-ratio: 3/1;
+    object-fit: contain;
+    width: 200px;
+}
+
+.catCon figure:first-child {
+    border-bottom: 2px solid;
+    border-image: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    border-image-slice: 1;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+}
+
+.catCon figure {
+    text-align: center;
+}
+
+.swiper-pagination-bullet-active {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+}
+
+.logSlider {
+    padding-bottom: 50px;
+}
+
+.banInfo figure img {
+    width: auto;
+}
+
+
+/* mentors section css end */

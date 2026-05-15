@@ -1,0 +1,116 @@
+.internship {
+    background-image: url('/images/bah.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 120px;
+}
+
+.internship figure img {
+    width: 100%;
+    position: relative;
+    bottom: -60px;
+}
+
+.internship p {
+    padding-left: 220px;
+}
+
+.internship figure {
+    margin-top: -270px;
+}
+
+.internship {
+    padding-bottom: 0;
+    overflow: hidden;
+}
+
+.internship .heading h2:nth-child(2) {
+    font-size: 130px;
+    color: #fff;
+    position: relative;
+    right: 110px;
+    top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: fit-content;
+}
+
+.internship .heading h2:nth-child(2) span {
+    font-size: 55px;
+    color: #000;
+    padding-top: 13px;
+}
+
+.internship .heading {
+    display: flex;
+}
+
+.internship .container .row {
+    position: relative;
+}
+
+.social .soci .item:last-child {
+    min-height: auto;
+    padding: 0;
+}
+
+.social {
+    position: absolute;
+    bottom: 40px;
+    right: 50px;
+    z-index: 1;
+    width: 370px;
+}
+
+.social .soci::after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    width: 32%;
+    height: 100%;
+    background: #1AA298;
+    background: linear-gradient(157deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 105%);
+    color: #fff;
+    z-index: -1;
+}
+
+.social .soci {
+    position: relative;
+    padding: 20px 20px 0;
+    color: #fff;
+}
+
+.social .soci .item {
+    display: flex;
+    padding-bottom: 20px;
+    min-height: 110px;
+}
+
+.social .soci .item h4 {
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+    width: 30%;
+    height: 100%;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.social .soci .item h5 {
+    font-size: 28px;
+    width: 70%;
+    color: #000;
+    padding-left: 20px;
+}
+
+.social .soci .item h4::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 73%;
+    background: #fff;
+    height: 2px;
+}

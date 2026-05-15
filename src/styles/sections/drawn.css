@@ -1,0 +1,79 @@
+section.drawn {
+    color: #fff;
+    background: #000;
+}
+
+section.drawn .heading {
+    text-align: center;
+    padding-bottom: 70px;
+}
+
+section.drawn .heading h2 {
+    padding-bottom: 15px;
+}
+
+.drn .item {
+    border-bottom: 2px solid;
+    border-image: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    border-image-slice: 1;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+}
+
+.dnwCon figure img {
+    width: 100%;
+}
+
+section.drawn h4 {
+    font-size: 30px;
+    padding-bottom: 10px;
+    font-weight: 700;
+}
+
+.dnwSlider {
+    margin-left: 70px;
+}
+
+.dnwSlider .swiper-slide .dnwCon:first-child {
+    margin-bottom: 50px;
+}
+
+.dnwCon h4 {
+    padding-top: 25px;
+}
+
+.dnwCon figure {
+    border-bottom: 6px solid;
+    border-image: linear-gradient(120deg, rgba(26, 162, 152, 1) 22%, rgba(96, 128, 196, 1) 80%);
+    border-image-slice: 1;
+}
+
+.dnwArrow {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 10px;
+}
+
+.dnwArrow {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 10px;
+}
+
+.dnwArrow svg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 2px;
+    background: linear-gradient(#000000f0, #000000) padding-box, linear-gradient(120deg, rgba(26, 162, 152, 1), rgba(96, 128, 196, 1)) border-box;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.dnwArrow svg:hover {
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    cursor: pointer;
+}

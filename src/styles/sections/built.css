@@ -1,0 +1,20 @@
+.built {
+    padding-bottom: 0;
+}
+
+.built .heading .h2 h2:first-child {
+    font-size: 125px;
+    font-weight: 900;
+    background: #6080C4;
+    background: linear-gradient(to right, #6080C4 10%, #0EA890 80%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1;
+    margin-top: -11px;
+}
+
+.built .heading .h2 {
+    display: flex;
+    gap: 30px;
+    padding-bottom: 30px;
+}

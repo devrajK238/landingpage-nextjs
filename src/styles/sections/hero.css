@@ -1,0 +1,55 @@
+/* banner section css start */
+
+.hero {
+    background-image: url(/images/banner.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    color: #ffffff;
+    padding: 0;
+    position: relative;
+    place-content: center;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.banCon h1 {
+    font-size: 67px;
+    line-height: 1;
+    font-weight: 900;
+    border-bottom: 2px solid #fff;
+    width: fit-content;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.banCon h2 {
+    font-size: 50px;
+}
+
+.banCon h3 {
+    font-size: 100px;
+    font-weight: 900;
+    background: #6080C4;
+    background: linear-gradient(to right, #6080C4 3%, #0EA890 40%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1;
+    margin-top: -10px;
+}
+
+.banCon h4 {
+    font-size: 30px;
+    font-weight: 100;
+}
+
+.banCon {
+    padding-top: 100px;
+}
+
+
+/* banner section css end */

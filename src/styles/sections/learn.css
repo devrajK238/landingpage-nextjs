@@ -1,0 +1,60 @@
+.lrnSlider .lrn-wrapper {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.lrnSlider .lrn-wrapper::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: #1AA298;
+    background: linear-gradient(120deg, rgba(26, 162, 152, 1) 0%, rgba(96, 128, 196, 1) 80%);
+    width: 100%;
+    height: 1px;
+}
+
+.lrnCon .item.itm:nth-child(2) figure {
+    width: 38%;
+}
+
+.lrnCon .item.itm:nth-child(1) h3 {
+    padding-left: 40px;
+}
+
+.lrnCon .item.itm:nth-child(2) h3 {
+    padding-left: 10px;
+}
+
+.lrnCon figure img {
+    aspect-ratio: 4/1;
+    object-fit: contain;
+    width: 220px;
+}
+
+.lrnCon .item:first-child {
+    padding-bottom: 40px;
+    margin-bottom: 30px;
+    min-height: 120px;
+}
+
+.lrnCon .item.itm {
+    display: flex;
+    align-items: center;
+}
+
+.lrnCon .item.itm figure {
+    width: 25%;
+}
+
+.lrnCon .item.itm h3 {
+    width: 75%;
+    padding-left: 10px;
+}
+
+.lrnCon .item.itm figure img {
+    width: 100%;
+    aspect-ratio: unset;
+}
